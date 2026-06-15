@@ -1,0 +1,6 @@
+{
+  "name": "Hospital Booking System",
+  "description": "A full-stack medical appointment scheduling and outpatient registration platform (医院挂号系统) built with React and Express, featuring department selection, doctor schedules, real-time slot concurrency management, and reservation history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
